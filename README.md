@@ -98,7 +98,7 @@ LUFFY/
 - [ ] **luffy/verl/verl/mix_src/mix_trainer_acc_rebatch.py:437** - make a canonical logger that supports various backend
 - [ ] **luffy/verl/verl/mix_src/mix_trainer_acc_rebatch.py:592** - check path
 - [ ] **luffy/verl/verl/mix_src/mix_trainer_acc_rebatch.py:628** - from remote not implemented yet
-- [ ] **luffy/verl/verl models/llama/megatron/layers/parallel_attention.py:380** - llama does not have dropout in the config??
+- [ ] **luffy/verl/verl/models/llama/megatron/layers/parallel_attention.py:380** - llama does not have dropout in the config??
 - [ ] **luffy/verl/verl models/llama/megatron/layers/parallel_decoder.py:78** - add sequence parallel operator reduce_scatter here
 - [ ] **luffy/verl/verl models/llama/megatron/layers/parallel_decoder.py:86** - add sequence parallel operator all_gather here
 - [ ] **luffy/verl/verl models/llama/megatron/layers/parallel_decoder.py:90** - add sequence parallel operator reduce_scatter here
@@ -115,7 +115,7 @@ LUFFY/
 - [ ] **luffy/verl/verl/protocol.py:350** - (zhangchi.usc1992) whether to copy
 - [ ] **luffy/verl/verl/single_controller/ray/base.py:439** - create a class with customizable name
 - [ ] **luffy/verl/verl/third_party/vllm/vllm_v_0_3_1/arg_utils.py:64** - (shengguangming): delete the unused args
-- [ ] **luffy/verl/verl/third_party vllm vllm v_0_3_1/arg_utils.py:147** - (woosuk): Support fine-grained seeds (e.g., seed per request).
+- [ ] **luffy/verl/verl/third_party vllm vllm_v_0_3_1/arg_utils.py:147** - (woosuk): Support fine-grained seeds (e.g., seed per request).
 - [ ] **luffy/verl/verl/third_party vllm vllm v_0_3_1/llm.py:237** - (shengguangming): maybe we can hack the autoregressive logics without only apply post process for better performance
 - [ ] **luffy/verl/verl/third_party vllm vllm v_0_3_1/llm.py:241** - (sgm): we can optimize it by making the dataloader yield List[int] without padding.
 - [ ] **luffy/verl/verl/third_party vllm vllm v_0_3_1/llm.py:257** - (shengguangming): can be optimzied by rewrite the Sampler._get_logprobs() logits
@@ -134,7 +134,7 @@ LUFFY/
 - [ ] **luffy/verl/verl/third_party vllm vllm v_0_3_1/worker.py:109** - do not use cupy
 - [ ] **luffy/verl/verl/third_party vllm vllm v_0_3_1/worker.py:209** - (woosuk): Profile swapping overhead and optimize if needed.
 - [ ] **luffy/verl/verl/third_party vllm vllm v_0_3_1/worker.py:291** - (shengguangming): maybe we should also flag the megatron is initialized
-- [ ] **luffy/verl/verl/third_party vllm vllm v_0_4_2/arg_utils.py:109** - (shengguangming): delete the unused args
+- [ ] **luffy/verl/verl/third_party vllm vllm v_0_4_2/arg_utils.py:109** - (shengguangming): delete unused args
 - [ ] **luffy/verl/verl/third_party vllm vllm v_0_4_2/arg_utils.py:192** - (woosuk): Support fine-grained seeds (e.g., seed per request).
 - [ ] **luffy/verl/verl/third_party vllm vllm v_0_4_2/arg_utils.py:257** - spec config
 - [ ] **luffy/verl/verl/third_party vllm vllm v_0_4_2/config.py:136** - for multimodal model
@@ -156,7 +156,7 @@ LUFFY/
 - [ ] **luffy/verl/verl/third_party vllm vllm v_0_4_2/model_runner.py:274** - (sgm): perform sampling on rank 0
 - [ ] **luffy/verl/verl/third_party vllm vllm v_0_4_2/parallel_state.py:236** - this will hang
 - [ ] **luffy/verl/verl/third_party vllm vllm v_0_4_2/parallel_state.py:245** - will hang when used with device mesh
-- [ ] **luffy/verl/verl/third_party vllm vllm v_0_4_2/parallel_state.py:247** - init using device mesh
+- [ ] **luffy/verl/verl/third_party vllm vll v_0_4_2/parallel_state.py:247** - init using device mesh
 - [ ] **luffy/verl/verl/third_party vllm vllm v_0_4_2/spmd_gpu_executor.py:62** - (sgm): verl not support speculative decode now
 - [ ] **luffy/verl/verl/third_party vllm vllm v_0_4_2/spmd_gpu_executor.py:208** - (sgm): not implemented async executor yet
 - [ ] **luffy/verl/verl/third_party vllm vllm v_0_4_2/tokenizer.py:61** - (sgm): the lora tokenizer is also passed, but may be different
